@@ -34,8 +34,17 @@ Test set = 20%
 
 Take away:
 
-* Tree Create After Decision Tree Algorithm
+* Tree Created After Decision Tree Algorithm
+
+![image](https://user-images.githubusercontent.com/50104405/161167339-f3ceb1dd-d9ec-48b3-b89f-4b8868638880.png)
+
 
 * Fit Statistics table displays statistics for the training, validation, and test data sets
 
+![image](https://user-images.githubusercontent.com/50104405/161167630-566b1121-e801-4b3e-854e-af5d45c049c8.png)
+
+
 * Confusion Matrix
+
+![image](https://user-images.githubusercontent.com/50104405/161167567-39e4d303-6c47-4bac-9bc8-40afdebc59fa.png)
+
